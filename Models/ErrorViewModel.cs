@@ -1,4 +1,4 @@
-namespace IsaqueGit2A.Models
+namespace FelipeGit2A.Models
 {
     public class ErrorViewModel
     {
